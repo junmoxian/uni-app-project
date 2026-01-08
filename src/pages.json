@@ -1,0 +1,86 @@
+{
+
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "uni-app"
+			}
+		},
+		{
+			"path": "pages/home/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/homework/index",
+			"style": {
+				"navigationBarTitleText": "任务"
+			}
+		},
+		{
+			"path": "pages/service/index",
+			"style": {
+				"navigationBarTitleText": "服务"
+			}
+		},
+		{
+			"path": "pages/my/index",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		}
+	],
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      // npm 方式
+      "^u-(.*)": "uview-pro/components/u-$1/u-$1.vue"
+      // uni_modules 方式
+      // "^u-(.*)": "@/uni_modules/uview-pro/components/u-$1/u-$1.vue"
+    }
+  },
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8",
+		"navigationStyle": "custom"
+	},
+	"tabBar": {
+      "color": "#738196",
+      "selectedColor": "#4f46e5",
+      "backgroundColor": "#ffffff",
+      "borderStyle": "black",
+      "height": "66px",
+      "fontSize": "12px",
+      "spacing": "6px",
+      "list": [
+        {
+            "pagePath": "pages/home/index",
+            "text": "首页",
+            "iconPath": "static/tabbar/home.svg",
+            "selectedIconPath": "static/tabbar/home_active.svg"
+            },
+            {
+            "pagePath": "pages/homework/index",
+            "text": "任务",
+            "iconPath": "static/tabbar/homework.svg",
+            "selectedIconPath": "static/tabbar/homework_active.svg"
+            },
+            {
+            "pagePath": "pages/service/index",
+            "text": "服务",
+            "iconPath": "static/tabbar/service.svg",
+            "selectedIconPath": "static/tabbar/service_active.svg"
+            },
+            {
+            "pagePath": "pages/my/index",
+            "text": "我的",
+            "iconPath": "static/tabbar/my.svg",
+            "selectedIconPath": "static/tabbar/my_active.svg"
+        }
+      ]
+	}
+}
